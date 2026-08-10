@@ -1,4 +1,125 @@
-# Portal de Becas – Estado (España)
+# Portal de Becas – Estado 🇪🇸
+
+A desktop application built with Java Swing that simulates the process of applying for a Spanish state scholarship.
+
+The project focuses on creating a clear step-by-step experience, combining form validation, progress feedback, eligibility logic and XML export in a simple institutional interface.
+
+> Educational project — not affiliated with the Spanish Government or the official Cl@ve service.
+
+---
+
+## Preview
+
+<p align="center">
+  <img src="docs/preview-home.png" alt="Portal de Becas preview" width="850">
+</p>
+
+---
+
+## About
+
+Portal de Becas – Estado was created as part of my Interface Development studies.
+
+The application guides the user through a complete scholarship application process, from a simulated Cl@ve PIN login to the final review and XML export.
+
+Instead of using one long form, the process is divided into smaller steps to make the application easier to follow.
+
+### Application flow
+
+`Home` → `Cl@ve PIN` → `Personal Data` → `Academic Data` → `Financial Data` → `Eligibility` → `Review` → `XML Export`
+
+---
+
+## Features
+
+- Simulated Cl@ve PIN authentication
+- Multi-step application flow
+- Personal, academic and financial forms
+- DNI/NIE and email validation
+- Required field validation
+- Progress indicator
+- Scholarship eligibility calculation
+- Final application review
+- XML file generation
+- File save dialog
+- Keyboard interaction using Enter
+- Reusable Swing UI components
+
+---
+
+## Tech Stack
+
+![Java](https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/Java-Swing-5382A1?style=flat-square)
+![XML](https://img.shields.io/badge/Data-XML-0060AC?style=flat-square)
+
+`Java` · `Swing` · `OOP` · `XML` · `File I/O` · `Form Validation`
+
+---
+
+## Screens
+
+<p align="center">
+  <img src="docs/screens/clave-pin.png" width="45%" alt="Cl@ve PIN">
+  <img src="docs/screens/personal-data.png" width="45%" alt="Personal data form">
+</p>
+
+<p align="center">
+  <img src="docs/screens/financial-data.png" width="45%" alt="Financial data form">
+  <img src="docs/screens/review.png" width="45%" alt="Application review">
+</p>
+
+---
+
+## How it works
+
+The user starts with information about the scholarship and who can apply.
+
+After the simulated Cl@ve PIN access, the application collects the required information across three stages:
+
+**Personal data**  
+Contact and identification information.
+
+**Academic data**  
+Study centre, qualification and expected graduation year.
+
+**Financial data**  
+Household income and family information used by the eligibility calculation.
+
+Before saving the application, the user can review everything and see the final **APTO / NO APTO** result.
+
+The confirmed application can then be exported as an XML file.
+
+---
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   └── Main.java
+│
+├── model/
+│   ├── DatosPersonales.java
+│   ├── DatosAcademicos.java
+│   ├── DatosFinancieros.java
+│   └── SolicitudBeca.java
+│
+├── ui/
+│   ├── InicioFrame.java
+│   ├── LoginClavePinDialog.java
+│   ├── DatosPersonalesFrame.java
+│   ├── DatosAcademicosFrame.java
+│   ├── DatosFinancierosFrame.java
+│   └── ResumenConfirmacionFrame.java
+│
+└── util/
+    ├── Animations.java
+    ├── NeoProgressBar.java
+    ├── NeoUI.java
+    ├── ProgressCalculator.java
+    ├── Validation.java
+    └── XmlWriter.java# Portal de Becas – Estado (España)
 
 A Java Swing desktop application that simulates the process of applying for a Spanish state scholarship.
 
